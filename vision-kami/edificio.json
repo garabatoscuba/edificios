@@ -1,0 +1,87 @@
+{
+ "n": "2026-12-29T22:19:13.327Z",
+ "dibujos": {
+  "calle/carros": "c14f1f9edcd66823",
+  "calle/consulado": "2cc5f1cc43a115b3",
+  "calle/giros": "17f01fd5ee8af037",
+  "calle/gorra": "e081bd3da4ee965c",
+  "calle/mujer": "b5e2b4608c8cd59a",
+  "calle/paseante": "e85de748f3c1b2bb",
+  "calle/perro": "2ab9a388071e0a72",
+  "calle/sombrero": "b43badc90eb087b0",
+  "esquina-dia": "de8720b3efe4d9f6",
+  "esquina-noche": "3f37ddac173859f1",
+  "kami-dentro": "ce5123754a47ee85",
+  "luz-kami": "81987c861a764452",
+  "luz-vision": "3bc54c7ea383d251",
+  "manzana-dia": "6bb4ff4cb5007c17",
+  "manzana-noche": "365d91c4e62ac0d3",
+  "vision-dentro": "57fb75abc354a07a"
+ },
+ "locales": {
+  "kami": {
+   "luz": [
+    145,
+    742,
+    241,
+    343
+   ],
+   "puerta": [
+    266,
+    755,
+    82,
+    215
+   ],
+   "pie": [
+    588,
+    1010
+   ],
+   "neon": {
+    "x": 297,
+    "y": 453.5,
+    "caida": 0.625,
+    "cuerpo": 46
+   }
+  },
+  "vision": {
+   "luz": [
+    253,
+    803,
+    241,
+    344
+   ],
+   "puerta": [
+    374,
+    815,
+    82,
+    220
+   ],
+   "pie": [
+    693,
+    1070
+   ],
+   "neon": {
+    "x": 362,
+    "y": 757,
+    "caida": 0.65,
+    "cuerpo": 32
+   }
+  }
+ },
+ "tanques": [
+  [
+   580,
+   651,
+   393,
+   456,
+   20
+  ],
+  [
+   657,
+   741,
+   336,
+   407,
+   25
+  ]
+ ]
+}
