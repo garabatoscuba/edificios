@@ -1,5 +1,62 @@
 {
  "gente": 0.6,
+ "quienes": [
+  {
+   "dibujo": "paseante"
+  },
+  {
+   "dibujo": "mujer"
+  },
+  {
+   "dibujo": "nino"
+  },
+  {
+   "dibujo": "nina"
+  },
+  {
+   "dibujo": "paseante",
+   "telaArriba": "#6f95b5",
+   "telaAbajo": "#8a7360",
+   "telaCalzado": "#f4ece6"
+  },
+  {
+   "dibujo": "sombrero"
+  },
+  {
+   "dibujo": "paseante",
+   "canoso": true,
+   "telaArriba": "#689c7c",
+   "telaAbajo": "#5c5468",
+   "telaCalzado": "#a5865c"
+  },
+  {
+   "dibujo": "mujer",
+   "telaArriba": "#e2ac4e",
+   "telaAbajo": "#6a6078"
+  },
+  {
+   "dibujo": "mujer",
+   "telaArriba": "#8eb296",
+   "telaAbajo": "#6d5446",
+   "telaCalzado": "#8d4a30"
+  },
+  {
+   "dibujo": "sombrero",
+   "telaArriba": "#8eb296",
+   "telaAbajo": "#8a7360"
+  },
+  {
+   "dibujo": "paseante",
+   "telaArriba": "#be5c50",
+   "telaAbajo": "#646060"
+  },
+  {
+   "dibujo": "paseante",
+   "canoso": true,
+   "telaArriba": "#d6c49e",
+   "telaAbajo": "#6d5446"
+  }
+ ],
  "foco": {},
  "letreros": {},
  "cosas": [
@@ -40,5 +97,5 @@
    "abre": "vision"
   }
  ],
- "n": "2026-12-30T19:16:14.516Z"
+ "n": "2026-12-30T21:18:10.480Z"
 }
