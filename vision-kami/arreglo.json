@@ -1,0 +1,44 @@
+{
+ "gente": 0.6,
+ "foco": {},
+ "letreros": {},
+ "cosas": [
+  {
+   "id": "neon-kami",
+   "tipo": "neon",
+   "x": 309.3,
+   "y": 809.5,
+   "talla": 0.5,
+   "color": "#ff8fd0",
+   "abre": "kami"
+  },
+  {
+   "id": "neon-vision",
+   "tipo": "neon",
+   "x": 418.5,
+   "y": 871.7,
+   "talla": 0.5,
+   "color": "#ffc94d",
+   "abre": "vision"
+  },
+  {
+   "id": "piso-kami",
+   "tipo": "piso",
+   "x": 309.4,
+   "y": 970.2,
+   "talla": 0.5,
+   "color": "#ff8fd0",
+   "abre": "kami"
+  },
+  {
+   "id": "piso-vision",
+   "tipo": "piso",
+   "x": 414.6,
+   "y": 1031.2,
+   "talla": 0.5,
+   "color": "#ffc94d",
+   "abre": "vision"
+  }
+ ],
+ "n": "2026-12-30T19:16:14.516Z"
+}
