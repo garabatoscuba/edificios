@@ -61,24 +61,6 @@
  "letreros": {},
  "cosas": [
   {
-   "id": "neon-kami",
-   "tipo": "neon",
-   "x": 309.3,
-   "y": 809.5,
-   "talla": 0.5,
-   "color": "#ff8fd0",
-   "abre": "kami"
-  },
-  {
-   "id": "neon-vision",
-   "tipo": "neon",
-   "x": 418.5,
-   "y": 871.7,
-   "talla": 0.5,
-   "color": "#ffc94d",
-   "abre": "vision"
-  },
-  {
    "id": "piso-kami",
    "tipo": "piso",
    "x": 309.4,
@@ -97,5 +79,5 @@
    "abre": "vision"
   }
  ],
- "n": "2026-12-30T21:18:10.480Z"
+ "n": "2026-12-30T21:37:13.649Z"
 }
