@@ -1,5 +1,5 @@
 {
- "n": "2026-12-29T22:19:13.327Z",
+ "n": "2026-12-30T23:26:45.898Z",
  "dibujos": {
   "calle/carros": "c14f1f9edcd66823",
   "calle/consulado": "2cc5f1cc43a115b3",
@@ -14,9 +14,31 @@
   "kami-dentro": "ce5123754a47ee85",
   "luz-kami": "81987c861a764452",
   "luz-vision": "3bc54c7ea383d251",
-  "manzana-dia": "6bb4ff4cb5007c17",
-  "manzana-noche": "365d91c4e62ac0d3",
-  "vision-dentro": "57fb75abc354a07a"
+  "manzana-dia": "aa04c7c54a518563",
+  "manzana-noche": "be10b003815b4283",
+  "vision-dentro": "4d8391f212fd518a"
+ },
+ "finas": {
+  "manzana-dia": [
+   "f1cfb333cc42c39b",
+   "aa04c7c54a518563"
+  ],
+  "manzana-noche": [
+   "69d5e35fbe2b1451",
+   "be10b003815b4283"
+  ],
+  "esquina-dia": [
+   "8e8253fc9eb33b1d",
+   "de8720b3efe4d9f6"
+  ],
+  "esquina-noche": [
+   "bc28a6baf920f037",
+   "3f37ddac173859f1"
+  ],
+  "calle/consulado": [
+   "a958564a11548369",
+   "2cc5f1cc43a115b3"
+  ]
  },
  "locales": {
   "kami": {
